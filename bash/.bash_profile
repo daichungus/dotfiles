@@ -8,7 +8,7 @@ fi
 # User specific environment and startup programs
 path_envs=()
 
-# Example
+# AppImages
 export APPIMAGES="$HOME/AppImages"
 path_envs+=("$APPIMAGES")
 
