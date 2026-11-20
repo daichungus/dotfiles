@@ -12,4 +12,8 @@ path_envs=()
 export APPIMAGES="$HOME/AppImages"
 path_envs+=("$APPIMAGES")
 
+# Cargo
+export CARGO="$HOME/.cargo/bin"
+path_envs+=("$CARGO")
+
 PATH="$( IFS=":" ; echo "${path_envs[*]}" ):$PATH"

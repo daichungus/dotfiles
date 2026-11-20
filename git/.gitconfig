@@ -7,9 +7,10 @@
 [user]
 	name = David Liu
 	email = daichungus@noreply.codeberg.org
+	signingKey = 12D696C6A30604C1
 	# email = 77701856+daichungus@users.noreply.github.com
 [commit]
-	gpgsign = true
+	gpgSign = true
 [pull]
 	rebase = true
 [diff]
