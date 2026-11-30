@@ -1,4 +1,4 @@
-# Aliases and small helpers
+# Aliases
 alias ll='ls -alF'
 alias la='ls -A'
 alias l='ls -CF'
@@ -8,4 +8,4 @@ alias egrep='egrep --color=auto'
 alias cls='clear'
 alias mpv='mpv --no-audio-display'
 alias shred='shred -uvz'
-# alias sudo='doas'
+alias sudo='doas'
