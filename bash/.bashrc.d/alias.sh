@@ -10,6 +10,6 @@ alias mpv='mpv --no-audio-display'
 alias shred='shred -uvz'
 alias sudo='doas'
 
-# Start KDE Plasma as child process
-alias kde='exec kmscon-launch-gui dbus-run-session startplasma-wayland'
-alias kde-temp='kmscon-launch-gui dbus-run-session startplasma-wayland'
+# Start and stop SDDM
+alias sddm-start='sudo systemctl start sddm'
+alias sddm-stop='sudo systemctl stop --no-block sddm'
